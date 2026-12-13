@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+/* Base spacing */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 25px;
+}
+
+section, header, footer {
+  margin: 0;
+  padding: 2em 5%;
+}
+
+.flex-container {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+
+.flex-container img {
+  width: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-align: center;
+  text-shadow: 5px 5px 5px green;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+h4 {
+  font-size: 1.4rem;
+}
+
+h5 {
+  font-size: 1.2rem;
+}
+
+h6 {
+  font-size: 0.8rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Header and buttons */
+header {
+  padding: 1em 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1em 2em;
+}
+
+header img {
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+}
+
+nav {
+  flex: 1 1 28rem;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5em 1em;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5em;
+}
+
+nav a.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.65em 1.25em;
+  border: 2px solid #f28c28;
+  border-radius: 0.35em;
+  background-color: #f28c28;
+  color: #241300;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #db7519;
+  border-color: #db7519;
+}
+
+a:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #b06000;
+  outline-offset: 4px;
+}
+
+/* The existing local photo loads without a third-party image service. */
+#hero {
+  box-sizing: border-box;
+  min-height: 20rem;
+  padding: 3em 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  text-align: center;
+  background-color: #173f39;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)), url("images/h.png");
+  background-size: cover;
+  background-position: center;
+}
+
+#hero h1 {
+  max-width: 28em;
+  margin: 0;
+  color: #fff;
+  text-shadow: 0 2px 4px #000;
+}
+
+/* Guide */
+#guide p {
+  text-align: center;
+  max-width: 20em;
+  margin: auto;
+}
+
+#guide h2 {
+  text-align: center;
+}
+
+#guide .flex-item {
+  flex: 1 1 0;
+  min-width: 0;
+  text-align: center;
+}
+
+#guide a {
+  display: inline-block;
+  margin-top: 0.75em;
+}
+
+#guide img {
+  display: block;
+  width: 50%;
+  margin: auto;
+}
+
+/* About and information */
+#about li {
+  list-style-type: none;
+}
+
+#about .flex-item {
+  flex: 48%;
+  margin: auto;
+}
+
+#about img {
+  box-sizing: border-box;
+  padding-left: 1em;
+}
+
+#about i {
+  margin-right: 0.5em;
+}
+
+#info i {
+  font-size: 2rem;
+  float: left;
+  margin-right: 0.5em;
+}
+
+#info .flex-item {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* Natural proportions keep the full portraits visible. */
+#info img {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  margin: 1em auto 0;
+}
+
+/* Banners and footer */
+#btn-banner {
+  text-align: center;
+}
+
+#btn-banner h3 {
+  margin-bottom: 1em;
+}
+
+#img-banner img {
+  margin: auto;
+  width: 10%;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+footer i {
+  font-size: 2rem;
+  margin-right: 0.5em;
+}
+
+footer li {
+  display: inline;
+}
+/* Local social icons remain visible when the icon kit is unavailable. */
+footer ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1em;
+  list-style: none;
+  padding: 0;
+}
+
+footer ul a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #175c35;
+}
+
+footer .social-icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+@media (max-width: 700px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    flex-basis: 100%;
+    font-size: 1.1rem;
+  }
+
+  #guide .flex-container,
+  #about .flex-container,
+  #info .flex-container {
+    flex-direction: column;
+    gap: 2em;
+  }
+
+  #hero {
+    min-height: 16rem;
+    padding: 2em 5%;
+  }
+}
+
+/* Founder tables: keep each portrait visible beside its information. */
+#tablePage > h1 {
+  margin: 1em 5% 0;
+}
+
+#tablePage .flex-item {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+#tablePage img {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+}
+
+#tablePage figure {
+  margin: 0;
+}
+
+#tablePage figcaption {
+  margin-top: 0.75em;
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 700px) {
+  #tablePage .flex-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.5em;
+  }
+}
+
+/* -- HALL OF FAME GALLERY -- */
+#galleryPage .img-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+#galleryPage .img-box {
+  width: 300px;
+  max-width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+#galleryPage .img-box img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: auto;
+}
+
+/* -- FORMS PAGE -- */
+/* Orange panels and green legends match the site's existing palette. */
+#formPage {
+  padding: 0 5%;
+}
+
+#formPage > p {
+  max-width: 38rem;
+  margin: 1em auto 1.5em;
+  text-align: center;
+}
+
+form {
+  max-width: 38rem;
+  margin: auto;
+  margin-bottom: 3rem;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 1.25rem;
+  padding: 1.25rem;
+  border: 2px solid #b06000;
+  border-radius: 0.75rem;
+  background-color: #f28c28;
+  color: #241300;
+}
+
+form h4 {
+  margin-top: 0.4em;
+  margin-bottom: 0.6em;
+  font-weight: normal;
+  font-size: inherit;
+  text-align: left;
+  text-shadow: none;
+}
+
+legend {
+  padding: 0.15em 0.5em;
+  border: 2px solid #b06000;
+  border-radius: 0.4rem;
+  background-color: #f28c28;
+  color: #173f39;
+  font-weight: bold;
+}
+
+/* Keep controls legible and inside their panels on narrow screens. */
+form input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]),
+form select, form textarea {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 0.35em 0 0.85em;
+  padding: 0.55em;
+  border: 1px solid #75512f;
+  border-radius: 0.3rem;
+  background-color: #fff;
+  color: #241300;
+  font: inherit;
+  font-size: 1.125rem;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+form input[type="checkbox"], form input[type="radio"] {
+  accent-color: #173f39;
+  margin-bottom: 0.75em;
+}
+
+#submitBtn {
+  display: block;
+  box-sizing: border-box;
+  width: 80%;
+  margin: auto;
+  padding: 0.8em 1em;
+  border: 2px solid #b06000;
+  border-radius: 0.75rem;
+  background-color: #f28c28;
+  color: #173f39;
+  font-family: inherit;
+  font-size: 1.625rem;
+}
+
+#submitBtn:hover {
+  background-color: #ffac59;
+  color: #102c27;
+}
+
+@media (max-width: 500px) {
+  #formPage {
+    font-size: 1.125rem;
+  }
+
+  fieldset {
+    padding: 1rem;
+  }
+
+  #submitBtn {
+    width: 100%;
+    font-size: 1.25rem;
+  }
+}
